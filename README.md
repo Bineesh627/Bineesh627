@@ -85,14 +85,14 @@ An IT solutions company empowering students, startups, and freelancers through c
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Bineesh627&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api?username=Bineesh627&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bineesh627&theme=tokyonight&hide_border=true" height="165"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bineesh627&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Bineesh627&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Bineesh627&theme=tokyonight&no-frame=true&margin-w=15&row=1" alt="trophies"/>
+<img src="https://github-profile-trophy-liard-delta.vercel.app/?username=Bineesh627&theme=tokyonight&no-frame=true&margin-w=15&row=1" alt="trophies"/>
 
 <br/>
 
