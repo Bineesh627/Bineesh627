@@ -1,59 +1,113 @@
-<h1 align="center">Hi there 👋, I'm Bineesh S</h1>
-<h3 align="center">Frontend Developer | Cyber Security Enthusiast | Python Dev</h3>
-
-<p align="center">
-  <a href="https://github.com/Bineesh627">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=14d8ff&center=true&vCenter=true&width=435&lines=Building+Secure+Web+Apps;Exploring+AI+Agents;Automating+with+Python;Always+Learning..." alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Bineesh627&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Bineesh627" />
-</p>
-
 <div align="center">
 
-  <a href="https://linkedin.com/in/bineesh627" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Bineesh S" /></a>
-  <a href="https://instagram.com/dream_boy_.627" target="blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="dream_boy_.627" /></a>
-  <a href="mailto:sbineesh172@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:14D8FF&height=220&section=header&text=Hi%20There,%20I'm%20Bineesh%20S%20👋&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Developer%20•%20Cybersecurity%20Specialist%20•%20Tech%20Entrepreneur&descAlignY=55&descSize=18&descColor=ffffff" width="100%"/>
+
+<a href="https://github.com/Bineesh627">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&pause=1000&color=14D8FF&center=true&vCenter=true&width=550&lines=Founder+%40+Fusintech;Co-founder+%26+COO+%40+Corepro+Techno+LLP;Building+Secure%2C+AI-Powered+Web+Apps;Automating+the+Boring+Stuff+with+Python;Hunting+for+SQL+Injection+Vulnerabilities" alt="Typing SVG" />
+</a>
+
+<br/><br/>
+
+<a href="https://bineeshs.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-14D8FF?style=for-the-badge&logo=vercel&logoColor=black" /></a>
+<a href="https://linkedin.com/in/bineesh627" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://instagram.com/dream_boy_.627" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="mailto:sbineesh172@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=Bineesh627&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Bineesh627&theme=tokyonight&no-frame=true&margin-w=15" alt="Bineesh627" />
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:14D8FF&height=3&width=100%" width="100%"/>
 
-<br />
+## 👨‍💻 About Me
 
-### 👨‍💻 About Me
+```yaml
+name: Bineesh S
+location: Kerala, India
+role: Founder @ Fusintech | Co-founder & COO @ Corepro Techno LLP
+focus: AI Development · Cybersecurity · Full-Stack Engineering
+currently_building: Secure, AI-powered web applications
+learning: AI Agents & advanced penetration testing techniques
+ask_me_about: [Cybersecurity, AI Agents, Python Automation, Web Design]
+fun_fact: I love hunting for SQL injection vulnerabilities 🕵️
+```
 
-- 🔭 I’m currently working on **Frontend Web Development & Cybersecurity projects.**
-- 🤝 I consider myself a **motivated individual with a strong work ethic.** I bridge the gap between secure backend logic and beautiful frontend design.
-- 💬 Ask me about **Cybersecurity, Python Automation, and Web Design.**
-- ⚡ Fun fact: **I love hunting for SQL injection vulnerabilities.**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:14D8FF&height=3&width=100%" width="100%"/>
 
----
+## 🏢 What I'm Building
 
-### 🛠️ Languages and Tools
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚀 Fusintech
+**Founder**
+Building AI-driven, security-first digital products — bridging robust backend logic with polished frontend design.
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ Corepro Techno LLP
+**Co-founder & COO**
+An IT solutions company empowering students, startups, and freelancers through custom websites, apps, and hands-on training in AI, IoT, and cybersecurity.
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:14D8FF&height=3&width=100%" width="100%"/>
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-| Frontend & Design | Backend & Scripting | Tools & OS |
-| :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" width="40" height="40"/> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" width="40" height="40"/> |
+**Frontend & Design**
+<br/>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,figma,photoshop" />
+
+<br/><br/>
+
+**Backend, AI & Scripting**
+<br/>
+<img src="https://skillicons.dev/icons?i=python,django,php,java,c" />
+
+<br/><br/>
+
+**Tools, OS & Databases**
+<br/>
+<img src="https://skillicons.dev/icons?i=linux,git,github,mysql,androidstudio,vscode" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:14D8FF&height=3&width=100%" width="100%"/>
 
-### 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Bineesh627&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Bineesh627&theme=tokyonight&hide_border=true" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bineesh627&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Bineesh627&theme=tokyonight&hide_border=true" alt="Bineesh627" />
+<img src="https://github-profile-trophy.vercel.app/?username=Bineesh627&theme=tokyonight&no-frame=true&margin-w=15&row=1" alt="trophies"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Bineesh627&theme=tokyo-night&hide_border=true" width="100%"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:14D8FF&height=3&width=100%" width="100%"/>
+
+<div align="center">
+
+### 📫 Let's Connect
+
+Always open to collaborating on AI, cybersecurity, and web projects.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:14D8FF&height=120&section=footer" width="100%"/>
 
 </div>
