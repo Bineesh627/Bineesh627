@@ -21,16 +21,16 @@
 
 ## 👨‍💻 About Me
 
-```yaml
-name: Bineesh S
-location: Kerala, India
-role: Founder @ Fusintech | Co-founder & COO @ Corepro Techno LLP
-focus: AI Development · Cybersecurity · Full-Stack Engineering
-currently_building: Secure, AI-powered web applications
-learning: AI Agents & advanced penetration testing techniques
-ask_me_about: [Cybersecurity, AI Agents, Python Automation, Web Design]
-fun_fact: I love hunting for SQL injection vulnerabilities 🕵️
-```
+<div align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1200&color=14D8FF&center=true&vCenter=true&width=600&height=100&lines=Founder+%40+Fusintech;Co-founder+%26+COO+%40+Corepro+Techno+LLP;Focus%3A+AI+%C2%B7+Cybersecurity+%C2%B7+Full-Stack+Dev;Based+in+Kerala%2C+India;Ask+me+about%3A+AI+Agents%2C+Python%2C+Pen-Testing;Fun+fact%3A+I+hunt+SQL+injection+vulnerabilities" alt="About Me Typing SVG" />
+</div>
+
+| | |
+|---|---|
+| 🔭 **Currently building** | Secure, AI-powered web applications |
+| 🌱 **Currently learning** | AI Agents & advanced penetration testing |
+| 🤝 **Approach** | Bridging secure backend logic with polished frontend design |
+| 📍 **Location** | Kerala, India |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:14D8FF&height=3&width=100%" width="100%"/>
 
@@ -38,17 +38,21 @@ fun_fact: I love hunting for SQL injection vulnerabilities 🕵️
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-### 🚀 Fusintech
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0e75b6,100:14D8FF&height=55&section=header&text=🚀%20Fusintech&fontSize=20&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%"/>
+
 **Founder**
-Building AI-driven, security-first digital products — bridging robust backend logic with polished frontend design.
+<br/>
+Building AI-driven, security-first digital products bridging robust backend logic with polished frontend design.
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-### 🛡️ Corepro Techno LLP
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:14D8FF,100:0e75b6&height=55&section=header&text=🛡️%20Corepro%20Techno%20LLP&fontSize=20&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%"/>
+
 **Co-founder & COO**
+<br/>
 An IT solutions company empowering students, startups, and freelancers through custom websites, apps, and hands-on training in AI, IoT, and cybersecurity.
 
 </td>
@@ -92,7 +96,7 @@ An IT solutions company empowering students, startups, and freelancers through c
 
 <br/>
 
-<img src="https://github-profile-trophy-liard-delta.vercel.app/?username=Bineesh627&theme=tokyonight&no-frame=true&margin-w=15&row=1" alt="trophies"/>
+<img src="./trophy.svg" alt="trophies"/>
 
 <br/>
 
