@@ -11,7 +11,7 @@
 <a href="https://bineeshs.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-14D8FF?style=for-the-badge&logo=vercel&logoColor=black" /></a>
 <a href="https://linkedin.com/in/bineesh627" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://www.instagram.com/bineesh__s" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="mailto:sbineesh172@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://huggingface.co/bineesh627" target="_blank"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=Bineesh627&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
 
@@ -65,23 +65,35 @@ Led AI strategy and product innovation, developed AI-powered software and intell
 
 <div align="center">
 
-**Frontend & Design**
+**AI & Machine Learning**
 <br/>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,figma,photoshop" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
 
 <br/><br/>
 
-**Backend, AI & Scripting**
+**Backend & Data**
 <br/>
-<img src="https://skillicons.dev/icons?i=python,django,php,java,c" />
+<img src="https://skillicons.dev/icons?i=django,postgres,docker,linux" />
 
 <br/><br/>
 
-**Tools, OS & Databases**
+**Frontend & Tools**
 <br/>
-<img src="https://skillicons.dev/icons?i=linux,git,github,mysql,androidstudio,vscode" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,git,github" />
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:14D8FF&height=3&width=100%" width="100%"/>
+
+## 🚀 Selected Work
+
+| Project | What it shows |
+|---|---|
+| **Conversa AI: WhatsApp AI Assistant** (private) | RAG assistant answering customers from business files, web pages and FAQs with hybrid vector and full-text search, human handover, voice transcription and cost tracking. 570+ automated tests. |
+| [**Cervical AI: Cancer Screening**](https://github.com/Bineesh627/cervical_ai) | Multimodal risk assessment from clinical data and Pap smear images with federated learning and Grad-CAM / SHAP explanations. |
+| [**RAG College Assistant**](https://github.com/Bineesh627/college_chatbot) | Chatbot answering admission questions from college web pages and PDFs, with source citations and an admin panel. |
+| [**Resume Parser**](https://github.com/Bineesh627/resume-parser) | AI microservice extracting structured candidate JSON and embeddings from PDF, DOCX and images. |
+| [**Hugging Face Models**](https://huggingface.co/bineesh627) | Published AI models and datasets. |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:14D8FF&height=3&width=100%" width="100%"/>
 
