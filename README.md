@@ -1,117 +1,60 @@
-<div align="center">
+# Hi, I am Bineesh S
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:14D8FF&height=220&section=header&text=Hi%20There,%20I'm%20Bineesh%20S%20👋&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Developer%20•%20Cybersecurity%20Specialist%20•%20Tech%20Entrepreneur&descAlignY=55&descSize=18&descColor=ffffff" width="100%"/>
+AI Engineer with 2 years of freelance experience and 31+ projects delivered. I build LLM and RAG assistants, NLP and computer vision models, and the Python backends behind them.
 
-<a href="https://github.com/Bineesh627">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&pause=1000&color=14D8FF&center=true&vCenter=true&width=550&lines=Founder+%40+Fusintech;Co-founder+%26+COO+%40+Corepro+Techno+LLP;Building+Secure%2C+AI-Powered+Web+Apps;Automating+the+Boring+Stuff+with+Python;Hunting+for+SQL+Injection+Vulnerabilities" alt="Typing SVG" />
-</a>
+Based in Alappuzha, Kerala, India. Open to relocating to Tokyo, Japan for the right AI engineering role.
 
-<br/><br/>
+Portfolio: https://bineeshs.vercel.app
+LinkedIn: https://www.linkedin.com/in/bineesh627
+Hugging Face: https://huggingface.co/bineesh627
 
-<a href="https://bineeshs.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-14D8FF?style=for-the-badge&logo=vercel&logoColor=black" /></a>
-<a href="https://linkedin.com/in/bineesh627" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://instagram.com/dream_boy_.627" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="mailto:sbineesh172@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+## What I build
 
-<img src="https://komarev.com/ghpvc/?username=Bineesh627&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+- LLM and RAG assistants with LangChain, embeddings, vector search, pgvector and ChromaDB
+- AI agents and automation with Claude API, Gemini API and Ollama
+- Machine learning with PyTorch, TensorFlow, Keras and Scikit-Learn
+- NLP and computer vision with OpenCV, federated learning and explainable AI
+- Full-stack products with Django, Django REST Framework, NestJS, React, Next.js, TypeScript and Flutter
+- Backends and data with PostgreSQL, MySQL, MongoDB, Redis, Celery and Docker
 
-</div>
+## Featured work
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:14D8FF&height=3&width=100%" width="100%"/>
+### Conversa AI: WhatsApp AI Assistant
+Python, Django, PostgreSQL, pgvector, Celery, Redis, Next.js, Docker
 
-## 👨‍💻 About Me
+A RAG assistant that answers customers from business files, web pages and FAQs, and hands over to a person when needed. Hybrid search combines vector embeddings with full-text search. Integrations for Gemini, OpenAI and Claude, voice transcription, document reading and cost tracking, with 570+ automated tests. Pre-launch.
 
-<div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1200&color=14D8FF&center=true&vCenter=true&width=600&height=100&lines=Founder+%40+Fusintech;Co-founder+%26+COO+%40+Corepro+Techno+LLP;Focus%3A+AI+%C2%B7+Cybersecurity+%C2%B7+Full-Stack+Dev;Based+in+Kerala%2C+India;Ask+me+about%3A+AI+Agents%2C+Python%2C+Pen-Testing;Fun+fact%3A+I+hunt+SQL+injection+vulnerabilities" alt="About Me Typing SVG" />
-</div>
+### [Cervical AI: Cancer Screening](https://github.com/Bineesh627/cervical_ai)
+PyTorch, Vision Transformer, Flower, OpenCV, Django
 
-| | |
-|---|---|
-| 🔭 **Currently building** | Secure, AI-powered web applications |
-| 🌱 **Currently learning** | AI Agents & advanced penetration testing |
-| 🤝 **Approach** | Bridging secure backend logic with polished frontend design |
-| 📍 **Location** | Kerala, India |
+A multimodal system combining clinical data with Pap smear images to assess risk, using federated learning so raw patient images stay at their source, with Grad-CAM and SHAP explanations. Model and dataset published on Hugging Face.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:14D8FF&height=3&width=100%" width="100%"/>
+### [RAG College Assistant](https://github.com/Bineesh627/college_chatbot)
+LangChain, ChromaDB, Ollama, Django
 
-## 🏢 What I'm Building
+A chatbot answering admission questions from college web pages and PDFs, with source citations, plus crawling and PDF ingestion and an admin panel for prompts, feedback and logs.
 
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
+### [TruthGuard: Fake News Detector](https://github.com/Bineesh627/fakenewsdetector)
+TensorFlow, Keras, Django
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0e75b6,100:14D8FF&height=55&section=header&text=🚀%20Fusintech&fontSize=20&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%"/>
+An LSTM classifier that labels pasted text or a URL with a confidence score. Model and dataset published on Hugging Face.
 
-**Founder**
-<br/>
-Building AI-driven, security-first digital products bridging robust backend logic with polished frontend design.
+### [AgriCrop AI: Crop Recommendation](https://github.com/Bineesh627/agricrop_ai)
+Scikit-Learn, Pandas, NumPy, Django
 
-</td>
-<td width="50%" valign="top" align="center">
+A Random Forest model recommending crops from 7 soil and climate inputs, with in-app retraining for admins.
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:14D8FF,100:0e75b6&height=55&section=header&text=🛡️%20Corepro%20Techno%20LLP&fontSize=20&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%"/>
+### Core Field CRM
+NestJS, PostgreSQL, Redis, React, Claude API
 
-**Co-founder & COO**
-<br/>
-An IT solutions company empowering students, startups, and freelancers through custom websites, apps, and hands-on training in AI, IoT, and cybersecurity.
+A multi-tenant field service platform with an offline-first staff app, database-level tenant isolation and Claude-powered suggestions that apply only after a person approves them. In development.
 
-</td>
-</tr>
-</table>
+## Experience
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:14D8FF&height=3&width=100%" width="100%"/>
+- Software Engineer, Fitaval, August 2026 to Present
+- AI Engineer, Corepro Techno LLP, March 2026 to December 2026
+- AI Engineer, Freelance, 2024 to Present
 
-## 🛠️ Tech Stack
+## Tools I work with
 
-<div align="center">
-
-**Frontend & Design**
-<br/>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,figma,photoshop" />
-
-<br/><br/>
-
-**Backend, AI & Scripting**
-<br/>
-<img src="https://skillicons.dev/icons?i=python,django,php,java,c" />
-
-<br/><br/>
-
-**Tools, OS & Databases**
-<br/>
-<img src="https://skillicons.dev/icons?i=linux,git,github,mysql,androidstudio,vscode" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:14D8FF&height=3&width=100%" width="100%"/>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=Bineesh627&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Bineesh627&theme=tokyonight&hide_border=true" height="165"/>
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Bineesh627&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-
-<br/>
-
-<img src="./trophy.svg" alt="trophies"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Bineesh627&theme=tokyo-night&hide_border=true" width="100%"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:14D8FF&height=3&width=100%" width="100%"/>
-
-<div align="center">
-
-### 📫 Let's Connect
-
-Always open to collaborating on AI, cybersecurity, and web projects.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:14D8FF&height=120&section=footer" width="100%"/>
-
-</div>
+Claude Code, Codex, Muse, Gemini and ChatGPT, with a focus on testing and evaluating AI output, not only building demos.
